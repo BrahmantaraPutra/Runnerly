@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="@color/runnerdarkblue">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        app:srcCompat="@drawable/logoname"
+        android:scaleType="centerCrop"
+        android:layout_marginTop="50dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="REGISTER"
+        android:textStyle="bold"
+        android:textSize="40sp"
+        android:textColor="@color/runnerwhite"
+        android:textAlignment="center"
+        android:layout_marginTop="20dp"/>
+
+    <EditText
+        android:id="@+id/txt_name"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_rounded"
+        android:layout_marginTop="20dp"
+        android:hint="Name"
+        android:textColorHint="@color/runnerlightgray"
+        android:backgroundTint="@color/runnerdarkgray"
+        android:textColor="@color/runnerwhite"
+        android:paddingHorizontal="20dp"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/txt_email"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_rounded"
+        android:layout_marginTop="20dp"
+        android:hint="Email"
+        android:textColorHint="@color/runnerlightgray"
+        android:backgroundTint="@color/runnerdarkgray"
+        android:textColor="@color/runnerwhite"
+        android:paddingHorizontal="20dp"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/txt_age"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_rounded"
+        android:layout_marginTop="20dp"
+        android:hint="Age"
+        android:inputType="number"
+        android:textColorHint="@color/runnerlightgray"
+        android:backgroundTint="@color/runnerdarkgray"
+        android:textColor="@color/runnerwhite"
+        android:paddingHorizontal="20dp"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/txt_password"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/background_rounded"
+        android:layout_marginTop="20dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textColorHint="@color/runnerlightgray"
+        android:backgroundTint="@color/runnerdarkgray"
+        android:textColor="@color/runnerwhite"
+        android:paddingHorizontal="20dp"
+        android:textSize="20sp"/>
+
+    <Button
+        android:id="@+id/btn_register"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/background_rounded"
+        android:text="SIGN UP"
+        android:textSize="20dp"
+        android:textColor="@color/runnerwhite"
+        app:backgroundTint="@color/runnerorange"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="15dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account?"
+            android:textColor="@color/runnerwhite"/>
+        <TextView
+            android:id="@+id/link_login"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/runnerorange"
+            android:text="Log in"
+            android:layout_marginLeft="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
